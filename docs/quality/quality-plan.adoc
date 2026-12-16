@@ -11,7 +11,7 @@
 | Typing | TypeScript (`tsc -b`) | CI on every PR
 | Unit tests | Vitest, written before the code (TDD) | CI on every PR
 | Architecture tests | ArchUnitTS | CI on every PR
-| Minimum coverage | Vitest coverage | Issue https://github.com/Glinbor10/housely/issues/12[#12]
+| Minimum coverage | Vitest coverage | Issue https://github.com/glinbor-studio/housely/issues/12[#12]
 | Dependency security | Dependabot, `npm audit` and CodeQL | Weekly and on release
 | Change review | Mandatory Pull Request, `main` protected | Always
 |===
