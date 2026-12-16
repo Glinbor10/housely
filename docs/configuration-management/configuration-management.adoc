@@ -3,7 +3,7 @@
 :lang: en
 
 == Version control
-* Repository `Glinbor10/housely`; `main` protected (PR and check required, no direct push).
+* Repository `glinbor-studio/housely`; `main` protected (PR and check required, no direct push).
 * Branches: `feat/`, `fix/`, `chore/`, `docs/`, `ci/`.
 * Conventional commits (`feat:`, `fix:`, `docs:`...), integrated by _squash merge_.
 

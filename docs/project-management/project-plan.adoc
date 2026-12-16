@@ -25,7 +25,7 @@ Later milestones (for example v0.4 "Expenses and more") added Google sign-in, ow
 | ID | Risk | Probability | Impact | Mitigation
 
 | R-01 | Badly defined Firestore rules expose a flat's data | Medium | High | Versioned rules with emulator tests before writing data code
-| R-02 | Exceeding the free-plan quota | Low | Medium | Periodic review of the usage in the Firebase console. Budget alerts need the Blaze plan (https://github.com/Glinbor10/housely/issues/20[#20])
+| R-02 | Exceeding the free-plan quota | Low | Medium | Periodic review of the usage in the Firebase console. Budget alerts need the Blaze plan (https://github.com/glinbor-studio/housely/issues/20[#20])
 | R-03 | A flatmate picks another's name | Medium | Low | Accepted; improved with Google login
 | R-04 | PWA limitations on iOS (push, cache) | Medium | Medium | Test on a real iPhone; push as an optional feature
 | R-05 | Tricount changes its links or grants no API | Medium | Low | Configurable link; own expenses module as an alternative

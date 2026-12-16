@@ -132,7 +132,7 @@ The version code that Android needs is made from the version: `1.2.3` becomes `1
 ## Download
 
 Every release attaches the signed APK, named `housely-X.Y.Z-release.apk`, to its GitHub Release:
-<https://github.com/Glinbor10/housely/releases/latest>
+<https://github.com/glinbor-studio/housely/releases/latest>
 
 **In testing:** the signed APK may not open on some phones (nothing happens on tap, with Chrome installed).
 Until the cause is found, the user manual sends people to install the app from Chrome.

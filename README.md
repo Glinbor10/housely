@@ -13,12 +13,12 @@
   <a href="https://housely-prod.web.app"><strong>Try it</strong></a> ·
   <a href="docs/implementation/user-manual.adoc">User manual</a> ·
   <a href="docs/README.adoc">Documentation</a> ·
-  <a href="https://github.com/Glinbor10/housely/releases">Releases</a>
+  <a href="https://github.com/glinbor-studio/housely/releases">Releases</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Glinbor10/housely/actions/workflows/merge-main.yml"><img src="https://github.com/Glinbor10/housely/actions/workflows/merge-main.yml/badge.svg" alt="Main pipeline status" /></a>
-  <a href="https://github.com/Glinbor10/housely/releases"><img src="https://img.shields.io/github/v/release/Glinbor10/housely?label=release" alt="Latest release" /></a>
+  <a href="https://github.com/glinbor-studio/housely/actions/workflows/merge-main.yml"><img src="https://github.com/glinbor-studio/housely/actions/workflows/merge-main.yml/badge.svg" alt="Main pipeline status" /></a>
+  <a href="https://github.com/glinbor-studio/housely/releases"><img src="https://img.shields.io/github/v/release/glinbor-studio/housely?label=release" alt="Latest release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue" alt="License: PolyForm Noncommercial 1.0.0" /></a>
   <img src="https://img.shields.io/badge/PWA-installable%20%C2%B7%20offline-5a0fc8" alt="Installable and offline PWA" />
   <img src="https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white" alt="React 19" />
@@ -112,7 +112,7 @@ You need your own Firebase project (Spark plan is enough), then the variables, e
 
 ## Roadmap, contributing and security
 
-- **Roadmap:** the [milestones](https://github.com/Glinbor10/housely/milestones) group the issues by version.
+- **Roadmap:** the [milestones](https://github.com/glinbor-studio/housely/milestones) group the issues by version.
 - **Contributing:** issues and pull requests are welcome. Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) first: every change starts from an issue and goes through a pull request.
 - **Security:** please do not open a public issue; follow [SECURITY.md](.github/SECURITY.md) and use GitHub's private vulnerability reporting.
 

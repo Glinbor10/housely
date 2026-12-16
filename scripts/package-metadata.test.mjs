@@ -13,7 +13,7 @@ describe('package metadata', () => {
 
   it('describes the project and points to its repository', () => {
     expect(pkg.description.length).toBeGreaterThan(20)
-    expect(pkg.repository.url).toContain('github.com/Glinbor10/housely')
+    expect(pkg.repository.url).toContain('github.com/glinbor-studio/housely')
   })
 
   it('stays private so it is never published to npm by accident', () => {
