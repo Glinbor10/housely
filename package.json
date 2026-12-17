@@ -72,7 +72,7 @@
     "prettier": "^3.9.10",
     "sharp": "^0.35.5",
     "typescript": "~7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.0.5"
   },
